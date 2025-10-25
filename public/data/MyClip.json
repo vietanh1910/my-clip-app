@@ -1,0 +1,44 @@
+[
+  {
+    "title": "My Clip Hero",
+    "description": "This is the main featured clip on top.",
+    "start": "images/hero.jpg",
+    "source_clip": "sources/HoChiMinh2.mp4"
+  },
+  {
+    "title": "My Clip 1",
+    "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+    "start": "images/start1.jpg",
+    "source_clip": "https://www.youtube.com/embed/tgbNymZ7vqY"
+  },
+  {
+    "title": "My Clip 2",
+    "description": "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
+    "start": "images/start2.jpg",
+    "source_clip": "https://www.youtube.com/embed/V-_O7nl0Ii0"
+  },
+  {
+    "title": "My Clip 3",
+    "description": "It has survived not only five centuries, but also the leap into electronic typesetting.",
+    "start": "images/start3.jpg",
+    "source_clip": "https://www.youtube.com/embed/jNQXAC9IVRw"
+  },
+  {
+    "title": "My Clip 4",
+    "description": "It was popularised in the 1960s with the release of Letraset sheets.",
+    "start": "images/start4.jpg",
+    "source_clip": "https://www.youtube.com/embed/aqz-KE-bpKQ"
+  },
+  {
+    "title": "My Clip 5",
+    "description": "More recently with desktop publishing software like Aldus PageMaker.",
+    "start": "images/start5.jpg",
+    "source_clip": "sources/HoChiMinh1.mp4"
+  },
+{
+    "title": "My Clip 6",
+    "description": "Including versions of Lorem Ipsum.",
+    "start": "images/start6.jpg",
+    "source_clip": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+}
+]
